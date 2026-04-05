@@ -1,0 +1,50 @@
+.hero-section {
+    display: flex;
+    gap: 1rem;
+    padding: 0rem 13rem;
+      background-color: #f8f8f8;
+  }
+  
+  .hero-item {
+    position: relative;
+    flex: 1;
+  }
+  
+  .hero-item img {
+    display: flex;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+  
+  .hero-content {
+    position: absolute;
+    bottom: 2rem;
+    left: 2rem;
+    color: white;
+  }
+  
+  .hero-content span {
+    font-size: 0.9rem;
+  }
+  
+  .hero-content h2 {
+    font-size: 2rem;
+    margin: 0.5rem 0;
+  }
+  
+  .hero-content button {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    border-radius: 20px;
+  }
+  
+  @media (max-width: 768px) {
+    .hero-section {
+      flex-direction: column;
+    }
+  }
+  
