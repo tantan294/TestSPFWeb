@@ -1,6 +1,6 @@
 .featured-collections {
     text-align: center;
-    padding:7rem 5rem;
+    padding: 4rem 1rem;
     background-color: #fff;
   }
   
@@ -17,7 +17,7 @@
 
   .collections-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 1rem;
     align-items: center;
     max-width: 1200px;
@@ -53,14 +53,20 @@
   }
 
   .collection-item-right {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
     gap: 1rem;
     height: 100%;
   }
 
   .collection-item.small {
       flex: 1;
+  }
+
+  @media (max-width: 992px) {
+    .collections-grid {
+      grid-template-columns: 1fr 1fr;
+    }
   }
 
   @media (max-width: 768px) {

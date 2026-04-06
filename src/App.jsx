@@ -9,14 +9,17 @@ import './App.css';
 
 function App() {
   return (
-    <div className="App">
+    <>
       <Header />
-      <Hero />
-      <Marquee />
-      <FeaturedCollections />
-      <NewArrivals />
+      <div className="App">
+        <Hero />
+              <Marquee />
+        <FeaturedCollections />
+        <NewArrivals />
+      </div>
+
       <Footer />
-    </div>
+    </>
   );
 }
 

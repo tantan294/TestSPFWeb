@@ -8,8 +8,7 @@ const Marquee = () => {
     "Subscribe and get 10% off your first purchase"
   ];
 
-  // Duplicate items for a seamless loop
-  const marqueeItems = [...items, ...items, ...items, ...items];
+  const marqueeItems = [...items, ...items, ...items, ...items, ...items, ...items, ...items, ...items, ...items, ...items, ...items, ...items, ...items];
 
   return (
     <div className="marquee-container">

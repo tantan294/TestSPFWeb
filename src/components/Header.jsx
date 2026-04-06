@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import './Header.css';
-import { FiSearch, FiUser, FiHeart, FiShoppingCart, FiMenu, FiX } from 'react-icons/fi';
+import { FiSearch, FiUser, FiClock, FiHeart, FiShoppingCart, FiMenu, FiX } from 'react-icons/fi';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -10,17 +10,17 @@ const Header = () => {
   };
 
   return (
-    <>
-      <header className="header">
+    <header className="header-container">
+      <div className="header">
         <div className="logo">
           <a href="/">UMINO</a>
         </div>
         <nav className={`navigation ${isMenuOpen ? 'active' : ''}`}>
           <ul>
-            <li><a href="/home">Home</a></li>
-            <li><a href="/shop">Shop</a></li>
-            <li><a href="/products">Products</a></li>
-            <li><a href="/pages">Pages</a></li>
+            <li><a href="/home">Home</a><span className="dropdown-arrow"></span></li>
+            <li><a href="/shop">Shop</a><span className="dropdown-arrow"></span></li>
+            <li><a href="/products">Products</a><span className="dropdown-arrow"></span></li>
+            <li><a href="/pages">Pages</a><span className="dropdown-arrow"></span></li>
             <li><a href="/blog">Blog</a></li>
             <li><a href="/sale">Sale</a></li>
             <li><a href="/buy-umino">Buy Umino!</a></li>
@@ -29,6 +29,7 @@ const Header = () => {
         <div className="header-icons">
           <a href="/search"><FiSearch /></a>
           <a href="/user"><FiUser /></a>
+          <a href="/history"><FiClock /></a>
           <a href="/wishlist"><FiHeart /></a>
           <a href="/cart">
             <FiShoppingCart />
@@ -38,8 +39,8 @@ const Header = () => {
             {isMenuOpen ? <FiX /> : <FiMenu />}
           </button>
         </div>
-      </header>
-    </>
+      </div>
+    </header>
   );
 };
 

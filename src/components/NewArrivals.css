@@ -1,8 +1,9 @@
 .new-arrivals {
-    text-align: center;
+    
+  text-align: center;
     padding: 2rem;
     background-color: #f9f9f9;
-
+    
   }
     .new-arrivals h2 {
     color: black;
@@ -14,10 +15,6 @@
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 1rem;
     margin-top: 2rem;
-     display: flex;
-    gap: 1rem;
-    padding: 0rem 17rem;
-      background-color: #f8f8f8;
   }
   
   .product-card {

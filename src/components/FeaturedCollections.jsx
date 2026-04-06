@@ -19,11 +19,11 @@ const FeaturedCollections = () => {
           <button>{collections[0].name}</button>
         </div>
         <div className="collection-item-right">
-            <div className="collection-item small">
+            <div className="collection-item">
                 <img src={collections[1].image} alt={collections[1].name} />
                 <button>{collections[1].name}</button>
             </div>
-            <div className="collection-item small">
+            <div className="collection-item">
                 <img src={collections[2].image} alt={collections[2].name} />
                 <button>{collections[2].name}</button>
             </div>
