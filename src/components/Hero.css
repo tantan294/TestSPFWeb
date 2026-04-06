@@ -8,6 +8,8 @@
   .hero-item {
     position: relative;
     flex: 1;
+    overflow: hidden;
+    border-radius: 8px;
   }
   
   .hero-item img {
@@ -15,6 +17,11 @@
     width: 100%;
     height: auto;
     border-radius: 8px;
+    transition: transform 0.3s ease;
+  }
+
+  .hero-item:hover img {
+    transform: scale(1.05);
   }
   
   .hero-content {
@@ -40,6 +47,11 @@
     color: black;
     cursor: pointer;
     border-radius: 20px;
+    transition: all 0.3s ease;
+  }
+
+  .hero-content button:hover {
+    background-color: #f0f0f0;
   }
   
   @media (max-width: 992px) {

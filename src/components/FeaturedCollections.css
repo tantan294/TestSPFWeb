@@ -35,6 +35,11 @@
     height: 100%;
     object-fit: cover;
     display: block;
+    transition: transform 0.3s ease;
+  }
+  
+  .collection-item:hover img {
+    transform: scale(1.05);
   }
   
   .collection-item button {
@@ -50,6 +55,12 @@
     border-radius: 20px;
     font-weight: 500;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+  }
+
+  .collection-item button:hover {
+    background-color: #f0f0f0;
+    box-shadow: 0 6px 8px rgba(0,0,0,0.15);
   }
 
   .collection-item-right {
